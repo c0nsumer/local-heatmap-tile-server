@@ -2,9 +2,13 @@
 
 A self-hosted, Docker-based system that imports GPS activity files and generates heatmap XYZ tiles for use with [MapLibre GL JS](https://maplibre.org/projects/gl-js/), [Leaflet](https://leafletjs.com/), [JOSM](https://josm.openstreetmap.de), and many other map clients.
 
+## Abandoned
+
+On 2026-Dec-11 I've abandoned this project in favor of [erik/hotpot](https://github.com/erik/hotpot/). It's much simpler, better, and does what I want. Any changes will either be made via PRs there or via contributions. This was a great way to get started with AI-aided development and prove out the concept, but I'm now moving on.
+
 ## Note about AI Development
 
-Almost the entirity of this project was built using [Claude](https://claude.ai) to both quickly scratch an itch and to become more comfortable and familiar with AI-assisted development, with a significant amount of manual bug testing and iterating through features. This tile server is something I've wanted for a while and this was a great way to learn more about this type of software development.
+Almost the entirety of this project was built using [Claude](https://claude.ai) to both quickly scratch an itch and to become more comfortable and familiar with AI-assisted development, with a significant amount of manual bug testing and iterating through features. This tile server is something I've wanted for a while and this was a great way to learn more about this type of software development.
 
 The code was almost entirely written by Claude, while I heavily edited the `README.md` files and other documentation for readability and voice.
 
